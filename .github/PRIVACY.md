@@ -8,4 +8,4 @@ Third-Party Access Because no data is collected, no data is shared with or sold 
 
 Transparency and Open Source We believe in complete transparency. Refloow Geo Forensics is open-source, meaning anyone can inspect the source code to verify our privacy claims. You can view the code and follow our development on GitHub at: https://github.com/Refloow/Refloow-Geo-Forensics
 
-Contact If you have any questions regarding this privacy policy, please contact refloowcontact@gmail.com
+Contact If you have any questions regarding this privacy policy, please contact contact@refloow.com
